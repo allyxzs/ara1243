@@ -1,0 +1,83 @@
+{
+ "rules": {
+  "minQuotes": 2,
+  "maxLeadDays": 14,
+  "autoApproveBelow": 2000
+ },
+ "requests": [
+  {
+   "id": "REQ-1",
+   "item": "Laptop stands",
+   "qty": 20,
+   "quotes": [
+    {
+     "supplier": "Alpha",
+     "unitPrice": 85,
+     "leadDays": 7
+    },
+    {
+     "supplier": "Beta",
+     "unitPrice": 79,
+     "leadDays": 12
+    },
+    {
+     "supplier": "Gamma",
+     "unitPrice": 92,
+     "leadDays": 5
+    }
+   ]
+  },
+  {
+   "id": "REQ-2",
+   "item": "Office chairs",
+   "qty": 10,
+   "quotes": [
+    {
+     "supplier": "Beta",
+     "unitPrice": 240,
+     "leadDays": 20
+    }
+   ]
+  },
+  {
+   "id": "REQ-3",
+   "item": "Monitors 27in",
+   "qty": 15,
+   "quotes": [
+    {
+     "supplier": "Alpha",
+     "unitPrice": 210,
+     "leadDays": 9
+    },
+    {
+     "supplier": "Delta",
+     "unitPrice": 205,
+     "leadDays": 16
+    }
+   ]
+  },
+  {
+   "id": "REQ-4",
+   "item": "Cables USB-C",
+   "qty": 100,
+   "quotes": [
+    {
+     "supplier": "Gamma",
+     "unitPrice": 6,
+     "leadDays": 4
+    },
+    {
+     "supplier": "Alpha",
+     "unitPrice": 7,
+     "leadDays": 6
+    }
+   ]
+  },
+  {
+   "id": "REQ-5",
+   "item": "Standing desks",
+   "qty": 6,
+   "quotes": []
+  }
+ ]
+}
